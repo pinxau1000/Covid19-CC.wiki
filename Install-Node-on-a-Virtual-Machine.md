@@ -19,8 +19,12 @@ You have can create a virtual machine using the way you like the most. We will u
 ## Install [Node.JS](https://nodejs.org/)
 1. To install [Node.JS](https://nodejs.org/) on Debian run the following commands as `root`. Use `sudo`, `su`, or login as `root` to ensure the proper installation.
 ```
-sudo curl -sL https://deb.nodesource.com/setup_lts.x | bash -
-sudo apt-get install -y nodejs
+sudo su
+curl -sL https://deb.nodesource.com/setup_lts.x | bash -
+apt-get install -y nodejs
 ```
+Run ```exit``` to exit root.
+
+2. Verify the installation with `node -v && npm -v`
 
 ### Done :ok_hand:
