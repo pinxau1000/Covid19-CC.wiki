@@ -16,14 +16,32 @@ You have can create a virtual machine using the way you like the most. We will u
 6. Start a SSH session with the command `vagrant ssh`.
 7. To exit and shutdown the machine run `exit` and `vagrant halt`.
 
+
 ## Install [Node.JS](https://nodejs.org/)
+### Install [Node.JS](https://nodejs.org/) using a Node version manager
+_This is the recommended way to install [Node.JS](https://nodejs.org/) (and [NPM](https://www.npmjs.com/))._
+1. Install a Node version manager. In this guide we will use [NVM](https://github.com/nvm-sh/nvm).
+2. As described in [NVM](https://github.com/nvm-sh/nvm) page use the following commands:
+``` shell
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.37.2/install.sh | bash
+```
+``` shell
+export NVM_DIR="$([ -z "${XDG_CONFIG_HOME-}" ] && printf %s "${HOME}/.nvm" || printf %s "${XDG_CONFIG_HOME}/nvm")"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm
+```
+3. Install [Node.JS](https://nodejs.org/) using [NVM](https://github.com/nvm-sh/nvm) with:
+   - `nvm install node` to install the latest version of node or
+   - `nvm install 14.15.4` to install a specific version, in this case 14.15.4
+
+### Install [Node.JS](https://nodejs.org/) without version manager
+_The recommended way to install [Node.JS](https://nodejs.org/) (and [NPM](https://www.npmjs.com/)) is to use a Node version manager. When installing without a version manager you may have permission issues when installing packages globally._
 1. To install [Node.JS](https://nodejs.org/) on Debian run the following commands as `root`. Use `sudo`, `su`, or login as `root` to ensure the proper installation.
 ```
 sudo su
 curl -sL https://deb.nodesource.com/setup_lts.x | bash -
 apt-get install -y nodejs
 ```
-Run ```exit``` to exit root.
+```exit``` to exit root.
 
 2. Verify the installation with `node -v && npm -v`
 
