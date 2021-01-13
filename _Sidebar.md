@@ -1,5 +1,4 @@
-- Home
-- Preparing the System for Development
-  - Install Node on a Virtual Machine
-  - Install Vue CLI and Create the First App
-- TODO...
+- ## Home
+- ## Preparing the System for Development
+  - ### [Install Node on a Virtual Machine](https://github.com/pinxau1000/Covid19-CC/wiki/Install-Node-on-a-Virtual-Machine)
+  - ### [Install Vue CLI and Create the First App](https://github.com/pinxau1000/Covid19-CC/wiki/Install-Vue-CLI-and-Create-the-First-App)
