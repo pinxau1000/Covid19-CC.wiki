@@ -6,6 +6,7 @@
 
 ## Created the first Vue project
 1. Run `vue create <Project Name>`. In this tutorial we will skip the prompts and use the default values using the command `vue create -d hello-world`.
+   - If you get an `ENOENT` error you probably are creating the project on a shared folder. We could find solutions to this problems, so you either create the project on another folder or install [Node.JS](https://nodejs.org/) on the host machine.
 2. Change directory to the project directory. `cd hello-world`.
 3. Serve the app with `npm run serve`.
 4. You should be able to navigate to the App interface using the browser.
