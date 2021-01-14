@@ -3,3 +3,4 @@
   - [Install Node on the Windows 10 Host Machine](https://github.com/pinxau1000/Covid19-CC/wiki/Install-Node-on-the-Windows-10-Host-Machine)
   - [Install Node on a Virtual Machine](https://github.com/pinxau1000/Covid19-CC/wiki/Install-Node-on-a-Virtual-Machine)
   - [Install Vue CLI and Create the First App](https://github.com/pinxau1000/Covid19-CC/wiki/Install-Vue-CLI-and-Create-the-First-App)
+  - [Setup a Headless Raspberry Pi](https://github.com/pinxau1000/Covid19-CC/wiki/Setup-a-Headless-Raspberry-Pi)
