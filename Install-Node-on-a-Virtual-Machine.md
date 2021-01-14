@@ -1,5 +1,7 @@
 In this tutorial a virtual machine running [Debian](https://www.debian.org/) is created in order to run [Node.JS](https://nodejs.org/) on a separate environment. If you will run [Node.JS](https://nodejs.org/) on your base system skip this tutorial.
 
+**_Attention! Some packages (like [@vue/cli](https://cli.vuejs.org/)) will not be able to run on the shared folder between the virtual machine and the host machine because of symbolic links! Install [Node.JS](https://nodejs.org/) on the host machine to avoid these kind of problems._**
+
 ## Gather the Required Elements 
 You have can create a virtual machine using the way you like the most. We will use Vagrant to do so.
 1. Download and Install [Vagrant](https://www.vagrantup.com/)
